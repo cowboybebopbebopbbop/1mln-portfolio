@@ -1,0 +1,14 @@
+{
+  "title": "Публичный портфель — 1 000 000 ₽",
+  "start_capital_rub": 1000000,
+  "cash_rub": 500000,
+  "position": {
+    "asset": "ETH",
+    "symbol": "ETHUSDT",
+    "rub_spent": 500000,
+    "entry_price_usd": 1850.0,
+    "purchase_usdrub": 85.0136,
+    "entry_date": "2026-08-18",
+    "qty_override": null
+  }
+}

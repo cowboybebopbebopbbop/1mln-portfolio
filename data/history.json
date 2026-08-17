@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "snapshots": [
+    {
+      "date": "2026-08-18",
+      "ts_utc": "2026-08-17T22:37:07Z",
+      "eth_usdt": 1905.04,
+      "usd_rub": 85.0136,
+      "eth_source": "binance.vision",
+      "fx_source": "cbr"
+    }
+  ]
+}

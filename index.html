@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Публичный портфель — 1 000 000 ₽</title>
+  <meta name="description" content="Публичный портфель на 1 000 000 ₽: ETH и кэш. Обновляется автоматически раз в день.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='11'%20fill='none'%20stroke='%23d89800'%20stroke-width='9'/%3E%3Ccircle%20cx='16'%20cy='16'%20r='11'%20fill='none'%20stroke='%23ffc800'%20stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-trend="flat">
+
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="ring" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="12" fill="none" stroke="#d89800" stroke-width="7"/>
+      <circle cx="16" cy="16" r="12" fill="none" stroke="#ffc800" stroke-width="5"/>
+      <path d="M8 10 A12 12 0 0 1 16 4" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/>
+    </symbol>
+    <symbol id="emerald" viewBox="0 0 32 32">
+      <polygon points="16,2 28,12 16,30 4,12" fill="#16a34a"/>
+      <polygon points="16,6 24,13 16,26 8,13" fill="#4ade80"/>
+      <polygon points="16,6 24,13 16,17 8,13" fill="#86efac"/>
+      <polygon points="13,7 17,7 12,13" fill="#fff" opacity=".75"/>
+    </symbol>
+  </svg>
+
+  <header class="hud" role="banner">
+    <dl class="hud-item">
+      <dt class="hud-label">SCORE <small lang="ru">итого</small></dt>
+      <dd class="hud-value" id="hud-total">—</dd>
+    </dl>
+    <dl class="hud-item">
+      <dt class="hud-label">TIME <small lang="ru">дней</small></dt>
+      <dd class="hud-value" id="hud-days">—</dd>
+    </dl>
+    <dl class="hud-item">
+      <dt class="hud-label"><svg class="icon-ring-sm" aria-hidden="true"><use href="#ring"/></svg> RINGS <small lang="ru">кэш</small></dt>
+      <dd class="hud-value hud-gold" id="hud-cash">—</dd>
+    </dl>
+    <span class="live-badge" id="live" hidden>&#9679; LIVE</span>
+  </header>
+  <div class="checker checker--thin" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="hero">
+      <i class="cloud" aria-hidden="true"></i><i class="cloud" aria-hidden="true"></i><i class="cloud" aria-hidden="true"></i>
+      <h1>Публичный портфель</h1>
+      <p class="hero-sub">Старт: 1 000 000 <span class="rub">₽</span> · <span id="start-date">—</span></p>
+      <div class="hero-total-wrap">
+        <div class="hero-total" id="total">1 000 000<span class="rub">₽</span></div>
+      </div>
+      <p class="chip" id="delta">…</p>
+      <p class="banner" id="banner" hidden></p>
+    </section>
+
+    <section class="cards">
+      <article class="card card-eth">
+        <h2><svg class="icon" aria-hidden="true"><use href="#emerald"/></svg> ETH</h2>
+        <dl class="kv">
+          <div><dt>Количество</dt><dd id="eth-qty">—</dd></div>
+          <div><dt>Вход</dt><dd id="eth-entry">$1 850</dd></div>
+          <div><dt>Цена сейчас</dt><dd id="eth-price">—</dd></div>
+          <div><dt>Стоимость</dt><dd id="eth-value">—</dd></div>
+          <div><dt>P&amp;L</dt><dd id="eth-pl">—</dd></div>
+        </dl>
+      </article>
+      <article class="card card-cash">
+        <h2><svg class="icon icon-ring" aria-hidden="true"><use href="#ring"/></svg> Кэш</h2>
+        <p class="card-value" id="cash-value">—</p>
+        <p class="card-note">Рублёвый резерв, не инвестирован</p>
+      </article>
+    </section>
+
+    <section class="card chart-panel">
+      <div class="chart-head">
+        <h2>Кривая капитала</h2>
+        <span class="chart-cap">снимки 1 раз в день</span>
+      </div>
+      <div id="chart" role="img" aria-label="График стоимости портфеля по дням"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="hills-wrap">
+      <svg class="hills" viewBox="0 0 720 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 90 Q 120 14 260 62 T 520 52 T 720 26 V 90 Z" fill="#1a9e3d"/>
+        <path d="M0 90 Q 180 34 360 72 T 720 58 V 90 Z" fill="#2fbf4f"/>
+      </svg>
+      <svg class="palm" viewBox="-28 -14 56 60" aria-hidden="true">
+        <rect x="-3" y="8" width="7" height="36" rx="2" fill="#7a4210"/>
+        <path d="M0 8 C -14 2 -22 6 -26 12 C -16 10 -8 12 0 8" fill="#1a9e3d"/>
+        <path d="M0 8 C 14 2 22 6 26 12 C 16 10 8 12 0 8" fill="#2fbf4f"/>
+        <path d="M0 8 C -8 -6 -16 -8 -22 -4 C -12 -4 -4 2 0 8" fill="#2fbf4f"/>
+        <path d="M0 8 C 8 -6 16 -8 22 -4 C 12 -4 4 2 0 8" fill="#1a9e3d"/>
+      </svg>
+    </div>
+    <div class="checker" aria-hidden="true"></div>
+    <div class="foot-meta">
+      <p>Обновлено: <time id="updated">—</time> <span id="live-echo"></span></p>
+      <p class="footnote">Данные обновляются автоматически раз в сутки. Цена ETH — Binance, курс — ЦБ РФ.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
