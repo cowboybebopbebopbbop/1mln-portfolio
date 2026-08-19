@@ -8,6 +8,14 @@
       "usd_rub": 85.0136,
       "eth_source": "binance.vision",
       "fx_source": "cbr"
+    },
+    {
+      "date": "2026-08-19",
+      "ts_utc": "2026-08-19T11:00:33Z",
+      "eth_usdt": 1919.92,
+      "usd_rub": 85.1645,
+      "eth_source": "binance.vision",
+      "fx_source": "cbr"
     }
   ]
 }
